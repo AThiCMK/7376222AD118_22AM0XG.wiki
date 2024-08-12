@@ -85,3 +85,19 @@ PORT MAPPING:
 
 ![image](https://github.com/user-attachments/assets/5cfefe01-8201-4b34-bfe9-7cde95325f2d)
 
+22. create app.py and write the following code in a text editor(like nano, vi)
+
+![image](https://github.com/user-attachments/assets/73f3fd5d-b617-4783-aac5-12543f287791)
+
+23. Run "python app.py"(if you don't have flask, run "pip install flask")
+
+![image](https://github.com/user-attachments/assets/bafc8fbe-2494-4cc6-8000-cf8cbaa6d166)
+
+Output:
+
+![Screenshot from 2024-08-12 15-57-36](https://github.com/user-attachments/assets/1422942e-9573-46ab-8ada-21aea10752df)
+
+![image](https://github.com/user-attachments/assets/313a0235-b6f3-4f2d-b18d-bff1987e7fb3)
+
+
+
