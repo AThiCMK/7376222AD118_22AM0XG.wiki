@@ -54,3 +54,34 @@ follow this steps,
 
 ![image](https://github.com/user-attachments/assets/b2f8375c-1ad6-4d44-a428-7483d2a1448c)
 
+14. Run "docker images"
+
+![image](https://github.com/user-attachments/assets/74c45b6b-ca6c-43ea-b189-7dcd3ded76b4)
+
+15. Run "docker run -itd nginx"
+
+-i - interactive
+
+-d - detached
+
+-t - tty - teletypewriter
+
+![image](https://github.com/user-attachments/assets/1214e4e8-23f8-4317-b702-535c3a2601b5)
+
+16. Run "docker ps"
+
+![image](https://github.com/user-attachments/assets/8b1737f3-363a-44d6-9f52-143f05b231b4)
+
+17. Run "docker stop <container_id>" and check the container status with "docker ps -a"
+18. Run "docker restart <container_id>" and check the container status with "docker ps -a"
+19. Run "docker stop <container_id>", then "docker start <container_id>" and check the container status with "docker ps -a" before running both commands
+20. Run "docker rm <container_id>", ensure the container is stopped before using remove command(use "docker stop <container_id>" to stop the container)
+
+![image](https://github.com/user-attachments/assets/4a570da7-f255-4ea9-9a87-887d9e2f3063)
+
+PORT MAPPING:
+
+21. Run "docker run -itd -p 7777:80 nginx"
+
+![image](https://github.com/user-attachments/assets/5cfefe01-8201-4b34-bfe9-7cde95325f2d)
+
