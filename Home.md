@@ -15,3 +15,14 @@
 6. Install Visual studio in App Center
 
 ![Screenshot from 2024-08-12 12-30-47](https://github.com/user-attachments/assets/1c5bee0a-f885-4546-82e4-68ff84078bda)
+
+7. python is in-build in Ubuntu 
+
+![Screenshot from 2024-08-12 12-45-50](https://github.com/user-attachments/assets/491ee956-3558-4b24-b5b2-a3f59393c9db)
+
+8. check docker version
+
+![Screenshot from 2024-08-12 12-47-12](https://github.com/user-attachments/assets/37cfdc85-b5c5-48b3-8c38-182bf851ff9d)
+
+
+
