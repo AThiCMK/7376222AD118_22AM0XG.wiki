@@ -20,9 +20,19 @@
 
 ![Screenshot from 2024-08-12 12-45-50](https://github.com/user-attachments/assets/491ee956-3558-4b24-b5b2-a3f59393c9db)
 
-8. check docker version
+8. check "docker version"
 
 ![Screenshot from 2024-08-12 12-47-12](https://github.com/user-attachments/assets/37cfdc85-b5c5-48b3-8c38-182bf851ff9d)
+
+9. Run "docker info"
+
+![Screenshot from 2024-08-12 14-05-20](https://github.com/user-attachments/assets/4081a013-da33-488f-885f-8da317ab43d1)
+
+10. Run "docker help"
+
+![Screenshot from 2024-08-12 14-08-23](https://github.com/user-attachments/assets/2ca40dab-9d4a-42b5-8900-9fd4c32bdeb5)
+
+11. Run "docker pull ngix"
 
 
 
