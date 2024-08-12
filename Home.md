@@ -99,5 +99,25 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/313a0235-b6f3-4f2d-b18d-bff1987e7fb3)
 
+Now to reproduce the above results inside Docker
+
+24. Create a Dockerfile (file shouldn't have any extensions)
+
+![image](https://github.com/user-attachments/assets/fd7fb5c5-08ac-469e-9c65-fc8621c39424)
+
+25. Run "docker build -t <username>/flask-hello-world .
+
+![image](https://github.com/user-attachments/assets/ea285a3d-58b9-4707-a01c-5b452881c9a8)
+
+26. Run "docker run -itd athicmk/flask-hello-world"
+
+![image](https://github.com/user-attachments/assets/ac1f2857-97d4-4ba3-a8da-4aee6fbdc248)
+
+Output:
+
+![image](https://github.com/user-attachments/assets/18c52bf9-31e9-40d1-8674-c7192a26f3b7)
+
+![image](https://github.com/user-attachments/assets/1e9dcb6e-514c-4e3f-a49e-cc413047e476)
+
 
 
