@@ -6,8 +6,8 @@
 3. Install Debian package with command "sudo apt-get install ./docker-desktop-amd64.deb" 
 4. There's a bug in Ubuntu 24.04 (for users having docker cli and docker-desktop on the same Linux machine), Use the following lines as a temporary workaround,
 
-               sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-               systemctl --user restart docker-desktop
+               $ sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+               $ systemctl --user restart docker-desktop
 5. Now you can open the docker desktop 
 
 ![Screenshot from 2024-08-12 12-27-00](https://github.com/user-attachments/assets/fc0df9bb-f125-41aa-a1ac-1bebf01a3e01)
@@ -32,7 +32,25 @@
 
 ![Screenshot from 2024-08-12 14-08-23](https://github.com/user-attachments/assets/2ca40dab-9d4a-42b5-8900-9fd4c32bdeb5)
 
-11. Run "docker pull ngix"
+11. Run "docker login"
 
+![image](https://github.com/user-attachments/assets/cfa83bf5-b6b8-4e94-b609-48d26759cfae)
 
+If you are getting the following error,
+
+![image](https://github.com/user-attachments/assets/c9b8e754-71fd-4b00-aeca-1a73d3b7e7b5)
+
+follow this steps,
+
+                   $ service docker stop
+                   $ rm ~/.docker/config.json
+                   $ service docker start
+
+12. Run "docker pull nginx"
+
+![image](https://github.com/user-attachments/assets/88869207-87ad-40bb-85d9-0d0c14fe02ab)
+
+13. Run "docker search nginx"
+
+![image](https://github.com/user-attachments/assets/b2f8375c-1ad6-4d44-a428-7483d2a1448c)
 
