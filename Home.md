@@ -163,4 +163,6 @@ Output:
 
 36. run "docker compose ps"(to see the list of running containers) and run "docker compose restart"
 
+![image](https://github.com/user-attachments/assets/53f8372b-6580-4db9-8433-1cebf223082b)
+
 ![image](https://github.com/user-attachments/assets/dbedc270-f0c9-4c6f-8e3f-93d98545c0b7)
