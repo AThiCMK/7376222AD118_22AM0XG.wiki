@@ -131,5 +131,19 @@ Output:
 
 29. Run "docker load -i file_name.tar"
 
-30. 
+![image](https://github.com/user-attachments/assets/d8de48fd-7d05-459b-8302-0660ddeaca8d)
+
+30. Publish your docker image with "docker push <image_name>
+
+![image](https://github.com/user-attachments/assets/725b7109-5dba-4876-8602-122caf71bc7d)
+
+31. Pull your friend's docker and verify their output:
+
+![image](https://github.com/user-attachments/assets/cd5cb4f4-257d-4406-9b98-f78afe7b588e)
+
+![image](https://github.com/user-attachments/assets/32429b08-536a-475e-bde7-5262e0eea0ed)
+
+![image](https://github.com/user-attachments/assets/63fe7f1c-97a7-48a0-90c2-efd1c8d3ce7e)
+
+
 
