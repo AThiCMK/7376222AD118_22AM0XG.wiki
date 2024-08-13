@@ -119,5 +119,15 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/1e9dcb6e-514c-4e3f-a49e-cc413047e476)
 
+27. Run "docker inspect <container_id or image_name>
 
+![image](https://github.com/user-attachments/assets/080d6471-d5fe-437b-85e6-2bfd2095972c)
+
+28. Run "docker save -o file_name.tar <image_name>
+
+![Screenshot from 2024-08-13 09-45-16](https://github.com/user-attachments/assets/87f815af-6c82-4eaa-9ca9-7f3de75e0dc1)
+
+![image](https://github.com/user-attachments/assets/45571fa4-85f4-43bf-8239-1a2d9164ea1e)
+
+2
 
