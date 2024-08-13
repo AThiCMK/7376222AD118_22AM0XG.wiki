@@ -145,5 +145,15 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/63fe7f1c-97a7-48a0-90c2-efd1c8d3ce7e)
 
+32. run "docker compose version"
 
+![image](https://github.com/user-attachments/assets/b71348d3-d0be-4c64-bb34-8f2e0907fdec)
+
+33. write a compose.yml/compose.yaml
+
+![image](https://github.com/user-attachments/assets/5e6c7658-e3fa-426d-a91c-b8cfe4fa372d)
+
+34. run "docker compose up
+
+![Screenshot from 2024-08-13 14-36-39](https://github.com/user-attachments/assets/96db1eed-0bc2-4779-9dd7-f3046907e243)
 
