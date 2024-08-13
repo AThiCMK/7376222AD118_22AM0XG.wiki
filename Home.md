@@ -153,7 +153,8 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/5e6c7658-e3fa-426d-a91c-b8cfe4fa372d)
 
-34. run "docker compose up
+34. run "docker compose up -d"
 
 ![Screenshot from 2024-08-13 14-36-39](https://github.com/user-attachments/assets/96db1eed-0bc2-4779-9dd7-f3046907e243)
 
+35. run "docker compose stop"
