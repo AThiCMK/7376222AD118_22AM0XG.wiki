@@ -162,3 +162,5 @@ Output:
 ![Screenshot from 2024-08-13 14-57-41](https://github.com/user-attachments/assets/5d77c1c6-d46f-4bb3-916e-1c3cad38e2c1)
 
 36. run "docker compose ps"(to see the list of running containers) and run "docker compose restart"
+
+![image](https://github.com/user-attachments/assets/dbedc270-f0c9-4c6f-8e3f-93d98545c0b7)
