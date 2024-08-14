@@ -193,12 +193,14 @@ Output:
 
 ![Screenshot from 2024-08-13 15-44-27](https://github.com/user-attachments/assets/71409545-7a79-42d6-9959-900d7324094b)
 
-41. Run "docker build -t <image_name> <path_to_Dockerfile>
+41. Run "docker build -t <image_name> <path_to_Dockerfile>"
 
 ![image](https://github.com/user-attachments/assets/61f8cbc9-c814-473d-bb89-a28f8dda7047)
 
-42. Run "docker run -it <image_nmae> (Pass other necessary arguments, if any required) 
+42. Run "docker run -it <image_nmae>" (Pass other necessary arguments, if any required.)
 
 ![Screenshot from 2024-08-13 15-51-23](https://github.com/user-attachments/assets/80560a29-8501-4e79-a8b9-6d5ff67449ea)
+
+43. Run "docker push <image_name>" (if you are not logged in, Run "docker login")
 
 ![image](https://github.com/user-attachments/assets/2d29f7e2-0f73-4091-979c-c93570e03e3b)
