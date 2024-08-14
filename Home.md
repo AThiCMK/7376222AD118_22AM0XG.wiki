@@ -1,3 +1,4 @@
+# Prerequisite:
 1. Logging in to Docker.
 2. Download the Docker-desktop for Linux-amd64 (Debian package)
 
@@ -19,6 +20,8 @@
 7. python is in-build in Ubuntu 
 
 ![Screenshot from 2024-08-12 12-45-50](https://github.com/user-attachments/assets/491ee956-3558-4b24-b5b2-a3f59393c9db)
+
+# Docker Commands:
 
 8. check "docker version"
 
@@ -85,6 +88,8 @@ PORT MAPPING:
 
 ![image](https://github.com/user-attachments/assets/5cfefe01-8201-4b34-bfe9-7cde95325f2d)
 
+# Docker File and Building Image:
+
 22. create app.py and write the following code in a text editor(like nano, vi)
 
 ![image](https://github.com/user-attachments/assets/73f3fd5d-b617-4783-aac5-12543f287791)
@@ -145,6 +150,8 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/63fe7f1c-97a7-48a0-90c2-efd1c8d3ce7e)
 
+# Docker Compose:
+
 32. run "docker compose version"
 
 ![image](https://github.com/user-attachments/assets/b71348d3-d0be-4c64-bb34-8f2e0907fdec)
@@ -161,7 +168,9 @@ Output:
 
 ![Screenshot from 2024-08-13 14-57-41](https://github.com/user-attachments/assets/5d77c1c6-d46f-4bb3-916e-1c3cad38e2c1)
 
-36. run "docker compose ps"(to see the list of running containers) and run "docker compose restart"
+36. run "docker compose ps"(to see the list of running containers) and
+
+    run "docker compose restart"
 
 ![image](https://github.com/user-attachments/assets/53f8372b-6580-4db9-8433-1cebf223082b)
 
@@ -173,9 +182,18 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/66453f9d-0af6-44a7-a79e-f4bdc5288156)
 
-![image](https://github.com/user-attachments/assets/dbedc270-f0c9-4c6f-8e3f-93d98545c0b7)
+
+# Deploying ML applications as a Container:
+
+39. Write the source code of the application
+
+![Screenshot from 2024-08-14 10-19-55](https://github.com/user-attachments/assets/e0dd85b0-7d32-47f1-a59d-d1d35430650e) 
+
+40. Write the Docker File for your ML application
 
 ![Screenshot from 2024-08-13 15-44-27](https://github.com/user-attachments/assets/71409545-7a79-42d6-9959-900d7324094b)
+
+41. Run "docker build -t <image_name> <path_to_Dockerfile>
 
 ![image](https://github.com/user-attachments/assets/61f8cbc9-c814-473d-bb89-a28f8dda7047)
 
