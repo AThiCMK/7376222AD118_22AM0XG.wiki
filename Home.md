@@ -165,11 +165,15 @@ Output:
 
 ![image](https://github.com/user-attachments/assets/53f8372b-6580-4db9-8433-1cebf223082b)
 
-![image](https://github.com/user-attachments/assets/dbedc270-f0c9-4c6f-8e3f-93d98545c0b7)
+37. run "docker compose logs" (to view your logs)
+
+![image](https://github.com/user-attachments/assets/a5d190f8-924a-41e4-b44c-1c2c9dea35e8)
+
+38. run "docker compose down" (to shut down all containers running by docker compose)
 
 ![image](https://github.com/user-attachments/assets/66453f9d-0af6-44a7-a79e-f4bdc5288156)
 
-![image](https://github.com/user-attachments/assets/a5d190f8-924a-41e4-b44c-1c2c9dea35e8)
+![image](https://github.com/user-attachments/assets/dbedc270-f0c9-4c6f-8e3f-93d98545c0b7)
 
 ![Screenshot from 2024-08-13 15-44-27](https://github.com/user-attachments/assets/71409545-7a79-42d6-9959-900d7324094b)
 
